@@ -1,0 +1,12 @@
+# Needed by every experiment.
+numpy==2.4.6
+scipy
+
+# Distances in dimension 2 and above, and experiment e5.
+POT
+
+# Experiment e5 only: https://github.com/sd-ot/pysdot
+pysdot==0.2.39
+
+# Drawing the figures.
+matplotlib
