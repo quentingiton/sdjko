@@ -1,6 +1,6 @@
 # sdjko - Semi-Discrete JKO flows (towards the standard Gaussian)
 
-Numerical experiments for the paper [Iterating semi-discrete JKO steps by stochastic approximation]() from [T. O. Gallouët](https://gallouet.github.io/), [Q. Giton](https://quentingiton.github.io/) and [Z. Kobeissi](https://ziadkobeissi.github.io/).
+Numerical experiments for the paper [Iterating semi-discrete JKO steps by stochastic approximation](https://arxiv.org/abs/2612.26235) from [T. O. Gallouët](https://gallouet.github.io/), [Q. Giton](https://quentingiton.github.io/) and [Z. Kobeissi](https://ziadkobeissi.github.io/).
 
 ## Requirements
 
